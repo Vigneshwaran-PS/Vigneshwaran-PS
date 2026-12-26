@@ -6,12 +6,12 @@ I’m a Java backend developer with 2+ years of experience building and supporti
 
 ## Technical focus
 
-- **REST APIs** — I build Spring Boot APIs and design idempotent operations so clients can retry requests safely.
-- **Java concurrency** — I use `CompletableFuture` to combine independent tasks and configure bounded thread pools to control how much work an executor queues.
-- **Data access** — I use Spring Data JPA and Hibernate with MySQL, optimize SQL queries and investigate deadlocks.
-- **Distributed locking** — I use Redisson with Redis to coordinate updates to the same resource across application instances.
-- **Messaging** — I use RabbitMQ queues to process events asynchronously and delay queues to defer work.
-- **API security** — I use Spring Security and Keycloak for JWT authentication and role-based access control, and HMAC signatures to detect request tampering.
+- **REST API design** — Idempotent Spring Boot endpoints that clients can retry safely.
+- **Java concurrency** — Parallel task execution with bounded thread pools and asynchronous result composition with `CompletableFuture`.
+- **Database performance** — MySQL query optimization and deadlock analysis in Spring Data JPA and Hibernate applications.
+- **Distributed locking** — Redis locks via Redisson to coordinate concurrent updates across application instances.
+- **Messaging** — Asynchronous event processing and delayed delivery with RabbitMQ.
+- **API security** — JWT authentication and role-based access with Spring Security and Keycloak, plus HMAC signatures for request integrity.
 
 ## Learning Lab
 
